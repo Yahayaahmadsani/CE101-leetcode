@@ -3,7 +3,12 @@
 **Starter source:** [Yahayaahmadsani/CE101-leetcode, `original.c`](https://github.com/Yahayaahmadsani/CE101-leetcode/blob/main/original.c)  
 **Compiler used:** Apple Clang 21.0.0, `-std=c99 -Wall -Wextra -pedantic`  
 **Reproducibility:** Run the commands in the “Compile and run” section from this folder.
+CE101 REPORT
+LeetCode Algorithm Analysis and Optimization Using C and AI 
 
+Yahaya Ahmad Sni
+230502728
+https://github.com/Yahayaahmadsani
 ## Question 1: Complexity basics
 
 ### a) Time complexity
